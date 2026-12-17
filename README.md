@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Mario 👋
 
-<!--
-**mariotama/mariotama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Automation Engineer based in Valencia, Spain. I build and scale end-to-end test frameworks with **Playwright + TypeScript**, running in **GitHub Actions**.
 
-Here are some ideas to get you started:
+- 🔁 Led the migration of 500–600 tests from Jenkins + Robot Framework to GitHub Actions + Playwright, cutting the run from 4–5 h to about 1 h (70–80% less).
+- 🤖 Introduced Spec-Driven Development with Claude Code to keep test creation controlled and traceable.
+- 📱 Mobile testing with BrowserStack, Playwright Mobile and Appium.
+- 🎓 ISTQB CTFL v4.0.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured project
+**[chatbox-qa-playwright](https://github.com/mariotama/chatbox-qa-playwright)**: a test framework for a non-deterministic AI chatbot. Property-based checks instead of exact text (grounding, injection resistance, topic limits, response time), with every check proven to fail, live runs against Gemini, and [Allure reports on GitHub Pages](https://mariotama.github.io/chatbox-qa-playwright/).
+
+### Stack
+Playwright · TypeScript · JavaScript · Python · Robot Framework · Selenium · Appium · GitHub Actions · Allure · Postman · REST / OpenAPI · Git · Jira
+
+### Contact
+[LinkedIn](URL) · Open to remote QA Automation / SDET roles
