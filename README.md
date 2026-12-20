@@ -8,7 +8,7 @@ QA Automation Engineer based in Valencia, Spain. I build and scale end-to-end te
 - 🎓 ISTQB CTFL v4.0.
 
 ### Featured project
-**[chatbox-qa-playwright](https://github.com/mariotama/chatbox-qa-playwright)**: a test framework for a non-deterministic AI chatbot. Property-based checks instead of exact text (grounding, injection resistance, topic limits, response time), with every check proven to fail, live runs against Gemini, and [Allure reports on GitHub Pages](https://mariotama.github.io/chatbox-qa-playwright/).
+**[chatbot-qa-playwright](https://github.com/mariotama/chatbot-qa-playwright)**: a test framework for a non-deterministic AI chatbot. Property-based checks instead of exact text (grounding, injection resistance, topic limits, response time), with every check proven to fail, live runs against Gemini, and [Allure reports on GitHub Pages](https://mariotama.github.io/chatbot-qa-playwright/).
 
 ### Stack
 Playwright · TypeScript · JavaScript · Python · Robot Framework · Selenium · Appium · GitHub Actions · Allure · Postman · REST / OpenAPI · Git · Jira
