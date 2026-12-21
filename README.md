@@ -14,4 +14,4 @@ QA Automation Engineer based in Valencia, Spain. I build and scale end-to-end te
 Playwright · TypeScript · JavaScript · Python · Robot Framework · Selenium · Appium · GitHub Actions · Allure · Postman · REST / OpenAPI · Git · Jira
 
 ### Contact
-[LinkedIn](URL) · Open to remote QA Automation / SDET roles
+[LinkedIn](https://www.linkedin.com/in/mario-tamarit-iborra-b53345286/) · Open to remote QA Automation / SDET roles
